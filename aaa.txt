@@ -1,0 +1,4 @@
+this is my first demo file. using git init
+git status
+git add with file name.
+git commit -m
