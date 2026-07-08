@@ -3,3 +3,4 @@ git status
 git add with file name.
 git commit -m
 git log
+git fetch
